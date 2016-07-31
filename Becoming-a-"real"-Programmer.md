@@ -92,7 +92,7 @@ Inside Program.cs replace the ```Main``` function with this one:
 static void Main(string[] args)
 {
     BotServices.Run(bot => {        
-        MyBot.bot = new BotBitsClient();
+        MyBot.bot = bot;
         EventLoader.Of(bot).LoadModule(typeof(MyBot));
         Login.Of(bot)
             .WithEmail("email", "password")
