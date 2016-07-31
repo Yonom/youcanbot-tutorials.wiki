@@ -105,4 +105,4 @@ static void Main(string[] args)
 
 From here on the possibilities are endless. Whenever you need help you can use Google to find tutorials and instructions for specific things. To improve your programming skills consider going to [DotNetPerls](http://www.dotnetperls.com/), a good site to learn about language features of C#.  
 Make sure to read [BotBits' README](https://github.com/Yonom/BotBits/blob/master/README.md) which covers the standard features of BotBits. 
-If you get stuck and can't find help anywhere, feel free to ask on the (Bots and Programming subforums)[http://forums.everybodyedits.com/viewforum.php?id=19] of Everybody Edits.
+If you get stuck and can't find help anywhere, feel free to ask on the [Bots and Programming subforums](http://forums.everybodyedits.com/viewforum.php?id=19) of Everybody Edits.
