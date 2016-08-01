@@ -10,7 +10,8 @@ _Hint:_ [Global values](Global-Values) are always accessible.
 
 Raised when the bot is started.
 
-Available values: None.
+### Available values: 
+None.
 
 ## on player join
 
