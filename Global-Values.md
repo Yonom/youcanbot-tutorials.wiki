@@ -39,7 +39,7 @@ Returns the requested _value_ associated with the given _user id_.
 
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_players.png)
 
-Returns an array with the user ids of every user.
+Returns an list with the user ids of every user.
 
 ## own player
 
