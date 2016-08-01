@@ -1,4 +1,4 @@
-Events allow your bot to react to events that happen in game. Each event supports a different set of values that can be accessed. 
+Events run the code below them when something happens and allow your bot to react to players' actions. Each event supports a different set of values that can be accessed. 
 
 _Hint:_ [Global values](Global-Values) are always accessible.
 
