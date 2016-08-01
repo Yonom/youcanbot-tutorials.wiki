@@ -1,6 +1,6 @@
 Actions allow you to interact with the game. 
 
-_Note:_ Actions are sent to the server. Trying to run too many actions all at once might get you disconnected!
+_Note:_ Actions are sent to the server. Trying to run too many actions at once might get you disconnected!
 
 # Puzzle Pieces
 
