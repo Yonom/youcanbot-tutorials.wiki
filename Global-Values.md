@@ -9,7 +9,6 @@ Most **values** are only accessible inside certain events, but some values are a
 Returns true if the given _key_ is currently pressed, otherwise false.
 
 ### Parameters:
-
 * _Key_: The key to check.  
 
 ## get value of player
@@ -18,8 +17,7 @@ Returns true if the given _key_ is currently pressed, otherwise false.
 
 Returns the requested _value_ associated with the given _user id_. 
 
-### Parameters
-
+### Parameters:
 * _Value_: The value request. Must be one of the supported values from the list below.  
 * _User id_: The user id of the user.  
 
