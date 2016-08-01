@@ -1,4 +1,4 @@
-Most **values** are only accessible inside certain events, but some values are always accessible. These are called global values. They can be accessed anywhere inside your code.
+Most values are only accessible inside certain events, but some values are always accessible. These are called global values. They can be accessed anywhere inside your code.
 
 # Puzzle Pieces
 
