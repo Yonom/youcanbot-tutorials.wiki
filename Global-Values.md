@@ -12,7 +12,7 @@ Returns true if the given _key_ is currently pressed, otherwise false.
 
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_player_get.png)
 
-Returns the requested _value_ associated with the given user id. Accepts all user value blocks.
+Returns the requested _value_ associated with the given _user id_. _Value_ accepts all user value blocks.
 
 ## players
 
