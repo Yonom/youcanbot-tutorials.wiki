@@ -12,7 +12,21 @@ Returns true if the given _key_ is currently pressed, otherwise false.
 
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_player_get.png)
 
-Returns the requested _value_ associated with the given _user id_. _Value_ accepts all user value blocks.
+Returns the requested _value_ associated with the given _user id_. 
+
+### Supported Value Puzzle Pieces
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_userid.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_username.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_smiley.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_goldcoins.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_bluecoins.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_x.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_y.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_speedx.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_speedy.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_horizontal.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_vertical.png)  
+![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_spacedown.png)  
 
 ## players
 
