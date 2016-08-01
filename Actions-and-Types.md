@@ -13,7 +13,7 @@ Changes the bot's smiley to the given _smiley_.
 ### Parameters:
 * _Smiley_: The new smiley. Must be one of the smiley types from the list below.
 
-### Smiley Types
+### Smiley Types:
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/types/types_smiley.png)  
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/types/types_smiley_id.png)  
 
@@ -44,7 +44,7 @@ Sends the given _quick chat_.
 ### Parameters:
 * _Quick chat_: The quick chat to send. Must be one of the quick chat types from the list below.
 
-### Quick Chat Types
+### Quick Chat Types:
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/types/types_autotext.png)  
 
 ## press key
@@ -58,7 +58,7 @@ Presses the given _key_ located at the given _x_ and _y_ location.
 * _X_: The horizontal location of the key block.
 * _Y_: The vertical location of the key block.
 
-### Key Types
+### Key Types:
 ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/types/types_key.png)  
 
 ## move to (simple)
