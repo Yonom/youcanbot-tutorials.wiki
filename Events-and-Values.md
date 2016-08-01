@@ -95,7 +95,7 @@ The user's horizontal speed ![](https://github.com/Yonom/youcanbot-tutorials/blo
 The user's vertical speed ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_speedy.png)  
 The user's horizontal acceleration ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_horizontal.png)  
 The user's vertical acceleration ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_vertical.png)  
-The user's the space key state ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_spacedown.png)  
+The user's the space key state (jump) ![](https://github.com/Yonom/youcanbot-tutorials/blob/master/wiki/values/values_spacedown.png)  
 
 ## on crown
 
